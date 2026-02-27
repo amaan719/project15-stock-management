@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.welcomeHeading{
+    background: linear-gradient(orange, white, green);
+    height: 65px;
+    display: flex;
+    letter-spacing: 5px;
+    color: rgb(53, 36, 36);
+    justify-content: center;
+    font-weight: 900;
+    align-items: center;
+}
+.buttons{
+    width: 100%;
+    height: 80vh;
+    background: #ccd9df;
+    display: flex;
+    /* opacity: .8; */
+}
+.powertool, .hardwaretool, .repairingtool{
+    width: 400px;
+    height: 70vh;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.5);
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.powertool:hover, .hardwaretool:hover, .repairingtool:hover{
+    width: 400px;
+    height: 70vh;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.5);
+    display: inline-block;
+    margin: 50px;
+    cursor: pointer;
+    transform: scale(1.02);
+}
+.power-img, .hardware-img, .repairing-img{
+    width: 100%;
+    height: 70%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.power-img{
+    background: url('images/1.jfif');
+}
+.hardware-img{
+    background: url('images/2.avif');
+    background-position: center;
+    background-size: cover;
+}
+.repairing-img{
+    background: url('images/3.avif');
+    background-position: center;
+    background-size: cover;
+}
+.power-btn, .hardware-btn, .repairing-btn{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    align-items: center;
+    /* background: green; */
+}
+.power-btn a, .hardware-btn a, .repairing-btn a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 20px;
+    font-weight: 600;
+    width: 50%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    background: linear-gradient(orange, white, green);
+}
+.footer{
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(orange, white, green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(53, 36, 36);
+    font-weight: 900;
+}
